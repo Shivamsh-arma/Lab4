@@ -1,0 +1,3 @@
+function square(n){ return function(x){ return x*x; } }
+let squareIt = square(5);
+alert("The square of 5 = " + squareIt(5));

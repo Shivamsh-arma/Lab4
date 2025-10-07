@@ -1,0 +1,1 @@
+function enter(){ const v=document.getElementById("numberInput").value; document.getElementById("output").innerText="You entered: "+v; }

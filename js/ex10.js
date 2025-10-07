@@ -1,0 +1,1 @@
+function createSquarer(){ let last=null; return function(){ const n=Number(document.getElementById("num").value); const sq=n*n; last=sq; document.getElementById("result").innerHTML=`<h3>The square of ${n} is ${sq}</h3>`; }; } const squareIt=createSquarer();

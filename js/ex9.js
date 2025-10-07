@@ -1,0 +1,1 @@
+function enter(){ const v=document.getElementById("numberInput").value; document.getElementById("display").innerHTML=`<h3>Value: ${v}</h3>`; }
